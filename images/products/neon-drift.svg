@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0630"/>
+      <stop offset="1" stop-color="#7b2ff7"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd23f"/>
+      <stop offset="1" stop-color="#ff3fa4"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="200" fill="url(#sky)"/>
+  <rect y="200" width="640" height="160" fill="#0d0630"/>
+  <circle cx="320" cy="200" r="90" fill="url(#sun)"/>
+  <g fill="#0d0630">
+    <rect x="220" y="160" width="200" height="6"/>
+    <rect x="220" y="176" width="200" height="8"/>
+    <rect x="220" y="192" width="200" height="10"/>
+  </g>
+  <g stroke="#36d6ff" stroke-width="2" stroke-opacity="0.8">
+    <path d="M0 230H640M0 260H640M0 300H640M0 350H640"/>
+    <path d="M320 200L320 360M320 200L160 360M320 200L480 360M320 200L0 340M320 200L640 340"/>
+  </g>
+  <text x="40" y="70" fill="#fff" font-family="Arial, sans-serif" font-weight="900" font-size="54" letter-spacing="4">NEON DRIFT</text>
+</svg>
